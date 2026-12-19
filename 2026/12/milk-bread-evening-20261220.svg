@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="610" viewBox="0 0 900 610">
+<rect width="900" height="610" rx="24" fill="#fbf7ef"/>
+<g font-family="'Noto Sans KR','Malgun Gothic',sans-serif" fill="#49392d">
+<text x="46" y="65" font-size="32" font-weight="700">저녁 일상 속 식빵 만들기</text><text x="46" y="105" font-size="20" fill="#736456">대기 시간에는 TV, 독서, 공부를 계속한다.</text>
+<rect x="46" y="139" width="806" height="65" rx="12" fill="#ead9be"/><text x="70" y="181" font-size="25" font-weight="700">계량·혼합 후 이스트 대기 5~10분</text>
+<g font-size="22"><rect x="46" y="228" width="210" height="82" rx="12" fill="#e0e9dc"/><text x="151" y="260" text-anchor="middle" font-weight="700">20분 휴지</text><text x="151" y="288" text-anchor="middle" font-size="18">TV / 공부</text>
+<rect x="267" y="228" width="80" height="82" rx="12" fill="#bd8655"/><text x="307" y="260" text-anchor="middle" fill="#fff" font-size="18">접기</text><text x="307" y="286" text-anchor="middle" fill="#fff" font-size="18">10회</text>
+<rect x="358" y="228" width="210" height="82" rx="12" fill="#e0e9dc"/><text x="463" y="260" text-anchor="middle" font-weight="700">20분 휴지</text><text x="463" y="288" text-anchor="middle" font-size="18">TV / 공부</text>
+<rect x="579" y="228" width="80" height="82" rx="12" fill="#bd8655"/><text x="619" y="260" text-anchor="middle" fill="#fff" font-size="18">접기</text><text x="619" y="286" text-anchor="middle" fill="#fff" font-size="18">5~6회</text>
+<rect x="670" y="228" width="182" height="82" rx="12" fill="#e0e9dc"/><text x="761" y="260" text-anchor="middle" font-weight="700">30분 휴지</text><text x="761" y="288" text-anchor="middle" font-size="18">TV / 공부</text>
+<rect x="46" y="334" width="156" height="80" rx="12" fill="#bd8655"/><text x="124" y="379" text-anchor="middle" fill="#fff" font-size="20">6등분</text>
+<rect x="213" y="334" width="184" height="80" rx="12" fill="#e0e9dc"/><text x="305" y="368" text-anchor="middle" font-weight="700">20분 휴지</text><text x="305" y="393" text-anchor="middle" font-size="18">TV / 공부</text>
+<rect x="408" y="334" width="118" height="80" rx="12" fill="#bd8655"/><text x="467" y="379" text-anchor="middle" fill="#fff" font-size="20">성형</text>
+<rect x="537" y="334" width="315" height="80" rx="12" fill="#e0e9dc"/><text x="695" y="368" text-anchor="middle" font-weight="700">최종 발효</text><text x="695" y="394" text-anchor="middle" font-size="18">40~60분 (예상)</text>
+<rect x="46" y="438" width="806" height="57" rx="12" fill="#ead9be"/><text x="449" y="475" text-anchor="middle" font-size="24" font-weight="700">200℃ 예열 → 190℃에서 20분 굽기</text></g>
+<text x="46" y="543" font-size="28" font-weight="700">총 약 3~3시간 30분</text><text x="46" y="576" font-size="19" fill="#736456">작업 약 20~30분 추정 · 식힘 시간 별도 · 실제 시간은 발효 상태에 따라 달라짐</text></g></svg>
