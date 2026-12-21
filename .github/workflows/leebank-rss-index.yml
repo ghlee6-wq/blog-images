@@ -1,0 +1,39 @@
+name: Update Leebank RSS index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/leebank-rss-index.yml'
+      - 'blog-index/sync_leebank.py'
+  workflow_dispatch:
+  schedule:
+    # 06:17 KST (UTC+9), every day
+    - cron: '17 21 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: leebank-rss-index
+  cancel-in-progress: false
+
+jobs:
+  update-index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect public post metadata
+        run: python3 blog-index/sync_leebank.py
+      - name: Save changed index only
+        run: |
+          git add blog-index/leebank.json
+          if git diff --cached --quiet; then
+            echo "Index unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh Leebank public RSS index"
+          git push origin HEAD:main
