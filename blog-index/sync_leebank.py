@@ -75,7 +75,10 @@ def load_existing(path):
     return {entry["url"]: entry for entry in document["posts"] if canonical(entry["url"])}
 
 def refresh(path=INDEX, reader=fetch_xml):
-    fresh = parse_rss(reader(BASE + "/rss"))
+    rss_root = reader(BASE + "/rss")
+    rss_item_count = len(rss_root.findall("./channel/item"))
+    fresh = parse_rss(rss_root)
+    rss_post_count = len(fresh)
     existing = load_existing(path)
     historical = set(existing) - set(fresh)
     # Keep older posts only while they remain in the public sitemap.
@@ -84,12 +87,15 @@ def refresh(path=INDEX, reader=fetch_xml):
         for url in historical & public:
             fresh[url] = existing[url]
     posts = sorted(fresh.values(), key=lambda p: (p["published_at"] or "", p["url"]), reverse=True)
-    document = {"source": BASE + "/rss", "scope": "public numeric post URLs", "count": len(posts), "posts": posts}
+    document = {"source": BASE + "/rss", "scope": "public numeric post URLs",
+                "rss_item_count": rss_item_count, "rss_post_count": rss_post_count,
+                "retained_from_sitemap": len(posts) - rss_post_count,
+                "count": len(posts), "posts": posts}
     path.parent.mkdir(parents=True, exist_ok=True)
     temp = path.with_suffix(".tmp")
     temp.write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temp.replace(path)
-    print(f"RSS index: {len(posts)} public posts")
+    print(f"RSS: {rss_item_count} entries, {rss_post_count} posts; index: {len(posts)} public posts")
 
 if __name__ == "__main__":
     try:
