@@ -1,4 +1,5 @@
 """Refresh a public Tistory post-metadata index. No post bodies or credentials."""
+import html
 import json
 import re
 import sys
@@ -43,7 +44,7 @@ def parse_rss(root):
     posts = {}
     for item in root.findall("./channel/item"):
         url = canonical(item.findtext("link"))
-        title = (item.findtext("title") or "").strip()
+        title = html.unescape(item.findtext("title") or "").strip()
         if not url or not title:
             continue
         raw_date = (item.findtext("pubDate") or "").strip()
@@ -51,7 +52,7 @@ def parse_rss(root):
             date = parsedate_to_datetime(raw_date).isoformat()
         except (ValueError, TypeError, OverflowError):
             date = None
-        categories = list(dict.fromkeys(c.text.strip() for c in item.findall("category")
+        categories = list(dict.fromkeys(html.unescape(c.text).strip() for c in item.findall("category")
                                         if c.text and c.text.strip()))
         posts[url] = {"title": title, "url": url, "published_at": date, "categories": categories}
     if not posts:
