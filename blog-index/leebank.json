@@ -1,11 +1,29 @@
 {
   "source": "https://leebank.tistory.com/rss",
   "scope": "public numeric post URLs",
-  "rss_item_count": 49,
-  "rss_post_count": 47,
+  "rss_item_count": 50,
+  "rss_post_count": 48,
   "retained_from_sitemap": 0,
-  "count": 47,
+  "count": 48,
   "posts": [
+    {
+      "title": "결산 업무에 AI를 적용하는 법 ②｜원천 데이터의 정형화와 클렌징",
+      "url": "https://leebank.tistory.com/59",
+      "published_at": "2026-12-24T09:03:41+09:00",
+      "categories": [
+        "자기개발/AI 활용하기",
+        "AI활용",
+        "PowerShell",
+        "결산자동화",
+        "데이터정형화",
+        "데이터클렌징",
+        "업무자동화",
+        "원천데이터",
+        "정합성검증",
+        "파이썬",
+        "회계업무"
+      ]
+    },
     {
       "title": "결산 업무에 AI를 적용하는 법 ①｜왜 업무 폴더 크롤링부터 시작해야 할까?",
       "url": "https://leebank.tistory.com/58",
