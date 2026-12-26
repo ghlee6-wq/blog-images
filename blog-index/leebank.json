@@ -3,9 +3,45 @@
   "scope": "public numeric post URLs",
   "rss_item_count": 50,
   "rss_post_count": 48,
-  "retained_from_sitemap": 0,
-  "count": 48,
+  "retained_from_sitemap": 2,
+  "count": 50,
   "posts": [
+    {
+      "title": "구슬 트랙 장난감 내돈내산 후기｜아이 크리스마스 선물로 만족한 이유",
+      "url": "https://leebank.tistory.com/61",
+      "published_at": "2026-12-25T17:01:28+09:00",
+      "categories": [
+        "내돈내산 후기",
+        "과학장난감",
+        "구슬굴리기",
+        "구슬트랙",
+        "내돈내산",
+        "마블런",
+        "아이선물",
+        "위치에너지",
+        "유아장난감",
+        "장난감후기",
+        "크리스마스선물"
+      ]
+    },
+    {
+      "title": "생각은 AI가, 기억은 노션이 한다면 나는 뭘 하지?｜GPT와 클로드 함께 쓰기",
+      "url": "https://leebank.tistory.com/60",
+      "published_at": "2026-12-24T22:56:07+09:00",
+      "categories": [
+        "자기개발/AI 활용하기",
+        "AI글쓰기",
+        "AI활용",
+        "GPT클로드",
+        "깃허브",
+        "노션",
+        "생성형AI",
+        "세컨드브레인",
+        "챗GPT",
+        "클로드",
+        "확장된마음"
+      ]
+    },
     {
       "title": "결산 업무에 AI를 적용하는 법 ②｜원천 데이터의 정형화와 클렌징",
       "url": "https://leebank.tistory.com/59",
