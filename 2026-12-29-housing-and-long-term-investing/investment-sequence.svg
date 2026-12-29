@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="294" viewBox="0 0 900 294" role="img" aria-labelledby="title desc">
+  <title id="title">30년 투자를 이어가는 순서</title>
+  <desc id="desc">주거비를 감당할 수 있는 실거주 집 확보, 월급에서 남는 돈의 적립, 장기투자를 위한 계좌 선택</desc>
+  <rect width="900" height="294" rx="22" fill="#f4f2eb"/>
+  <text x="450" y="61" fill="#223c32" font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="38" font-weight="700" text-anchor="middle">30년 투자를 이어가는 순서</text>
+  <path d="M180 125H720" stroke="#9aa996" stroke-width="3"/>
+  <g fill="#315749">
+    <circle cx="180" cy="125" r="12"/><circle cx="450" cy="125" r="12"/><circle cx="720" cy="125" r="12"/>
+  </g>
+  <g fill="#223c32" font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="33" font-weight="700" text-anchor="middle">
+    <text x="180" y="185">실거주 확보</text><text x="450" y="185">꾸준한 적립</text><text x="720" y="185">계좌 선택</text>
+  </g>
+  <g fill="#42594e" font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="24" text-anchor="middle">
+    <text x="180" y="226">감당할 수 있는 주거비</text><text x="450" y="226">월급에서 남는 돈</text><text x="720" y="226">오래 굴릴 투자 자금</text>
+  </g>
+</svg>
