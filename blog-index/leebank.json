@@ -3,9 +3,26 @@
   "scope": "public numeric post URLs",
   "rss_item_count": 50,
   "rss_post_count": 48,
-  "retained_from_sitemap": 3,
-  "count": 51,
+  "retained_from_sitemap": 4,
+  "count": 52,
   "posts": [
+    {
+      "title": "40대 김차장은 30년 동안 투자를 이어갈 수 있을까",
+      "url": "https://leebank.tistory.com/63",
+      "published_at": "2026-12-29T21:03:30+09:00",
+      "categories": [
+        "나도 사보자_부동산",
+        "ISA",
+        "내집마련",
+        "부동산레버리지",
+        "생애주기",
+        "실거주",
+        "연금저축",
+        "자산배분",
+        "장기투자",
+        "주거안정"
+      ]
+    },
     {
       "title": "오늘의집 나누벨 모렌 미드센츄리 모듈 선반 내돈내산 후기｜거친 표면, 600~800방 사포로 해결",
       "url": "https://leebank.tistory.com/62",
